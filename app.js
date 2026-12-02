@@ -6,7 +6,7 @@
 'use strict';
 
 // Where a fire click goes. View 2 needs to read ?fire=<key> to open the right fire.
-var VIEW2_URL = 'https://madisonsansone.github.io/csci2370-view2/';
+var VIEW2_URL = 'https://eadsfouche29.github.io/csci2370-view2/';
 
 // One-hue sequential ramps, light -> dark (dataviz palette: blue for precip, orange for temp)
 var RAMPS = {

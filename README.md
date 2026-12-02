@@ -83,11 +83,7 @@ Keep the camera and mesh untouched so the render stays aligned. Save a hand rend
 
 ## Link to View 2
 
-A click goes to `https://madisonsansone.github.io/csci2370-view2/?fire=<key>`, where `<key>` is one of `dixie`, `north`, `august`, `caldor`, `creek`, `castle`. View 2 needs to read that parameter. For example, near the top of View 2's `app.js`, after `cur` and `FIRES` are defined:
-
-```js
-var q = new URLSearchParams(location.search).get('fire');
-if (q && FIRES[q]) cur.fire = q;
-```
-
-View 2 also needs data entries for the four fires it doesn't have yet (August, Caldor, Creek, Castle).
+A click goes to `https://eadsfouche29.github.io/csci2370-view2/?fire=<key>` (`VIEW2_URL` in `app.js`), where `<key>` is
+one of `dixie`, `north`, `august`, `caldor`, `creek`, `castle`. That site is a fork of Madison's View 2
+(`madisonsansone/csci2370-view2`) with terrain, Landsat imagery and MTBS perimeters added; it reads `?fire=` and has
+data for all six fires.
